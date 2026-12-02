@@ -1389,7 +1389,7 @@ R.pickup=()=>{
        ${courierOK?`<button type="button" role="radio" aria-checked="${S.collection==='courier'}" class="opt ${S.collection==='courier'?'sel':''}" id="courierBtn"><span class="ic">${collectionIcon(true)}</span><span class="tx"><span class="tt">${lang==='en'?'I would like to arrange an Uber/Bolt courier':'Gostaria de solicitar um estafeta Uber/Bolt'}</span></span>${addTag(2)}</button>`:''}
      </div>${S.collection?`<p class="note" id="pickNote">${pickNote()}</p>`:''}`;
   if(availabilityPhase){
-    B().innerHTML=head(lg("When do you need the cake?","Quando precisa do bolo?"),lg("Check availability before customizing your cake.","Verifique a disponibilidade antes de personalizar o seu bolo."))+calendarHtml+
+    B().innerHTML=head(lg("Check Availability","Verificar disponibilidade"),lg("Choose your pickup date and time before customizing your cake.","Escolha a data e a hora de levantamento antes de personalizar o seu bolo."))+calendarHtml+
       `<p class="note soft">${lang==='en'?'Your order is subject to final confirmation.':'A sua encomenda está sujeita a confirmação final.'}</p>`;
   }else if(pickupEditing){
     B().innerHTML=head(lg("Confirm your collection","Confirme o levantamento"),lg("Change the selected date or time below.","Altere abaixo a data ou hora selecionada."))+calendarHtml+collectionHtml;
